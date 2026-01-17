@@ -1,5 +1,5 @@
 :root {
-    --primary: #0044cc; /* Azul institucional forte */
+    --primary: #0044cc;
     --primary-dark: #002a80;
     --accent: #00aaff;
     --text-dark: #333333;
@@ -29,7 +29,6 @@ body {
     padding: 0 20px;
 }
 
-/* Hero Section */
 .hero {
     background: linear-gradient(135deg, var(--primary-dark), var(--primary));
     color: var(--white);
@@ -95,7 +94,6 @@ body {
     background-color: rgba(255,255,255,0.1);
 }
 
-/* Stats Section */
 .stats-section {
     background: var(--white);
     transform: translateY(-30px);
@@ -128,7 +126,6 @@ body {
     font-weight: 800;
 }
 
-/* Generic Sections */
 .section {
     padding: 60px 0;
 }
@@ -144,7 +141,6 @@ body {
     background-color: var(--bg-light);
 }
 
-/* Cards Grid */
 .cards-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -176,8 +172,6 @@ body {
     font-size: 1.2rem;
     margin-bottom: 15px;
 }
-
-/* Accordion */
 .accordion {
     background-color: var(--primary);
     color: var(--white);
@@ -195,12 +189,12 @@ body {
 }
 
 .accordion:after {
-    content: '\002B'; /* Plus sign */
+    content: '\002B';
     font-weight: bold;
 }
 
 .active:after {
-    content: "\2212"; /* Minus sign */
+    content: "\2212"; 
 }
 
 .panel {
@@ -224,7 +218,6 @@ body {
     font-size: 0.9rem;
 }
 
-/* Two Columns */
 .grid-2-col {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -248,7 +241,6 @@ body {
     color: green;
 }
 
-/* News */
 .news-item {
     border-left: 3px solid var(--accent);
     padding-left: 15px;
@@ -262,7 +254,6 @@ body {
     text-transform: uppercase;
 }
 
-/* Footer */
 .footer {
     background-color: #1a1a1a;
     color: #fff;
@@ -305,10 +296,10 @@ body {
     color: #777;
 }
 
-/* Mobile Responsive */
 @media (max-width: 768px) {
     .hero h1 { font-size: 2.5rem; }
     .grid-2-col { grid-template-columns: 1fr; }
     .footer-grid { grid-template-columns: 1fr; }
     .hero-actions { display: flex; flex-direction: column; gap: 10px; }
+
 }
